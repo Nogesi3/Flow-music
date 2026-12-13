@@ -1,0 +1,1 @@
+{"name":"flow-music-api","version":"1.0.0","private":true,"type":"module","scripts":{"start":"node server.js"},"dependencies":{"youtubei.js":"latest"},"engines":{"node":">=22"}}
